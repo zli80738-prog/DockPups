@@ -1,5 +1,7 @@
 # DockPups 2.0 · 实拍幼犬桌宠
 
+**[下载 macOS 版](https://github.com/zli80738-prog/DockPups/releases/download/v2.0.0/DockPups-2.0-macOS.zip)　·　[下载 Windows 版](https://github.com/zli80738-prog/DockPups/releases/download/v2.0.0/DockPups-2.0-Windows-x64.zip)　·　[仅下载狗狗资源](https://github.com/zli80738-prog/DockPups/releases/download/v2.0.0/DockPups-2.0-Packs.zip)**
+
 ![麦芽、雪球和米粒的动作对照](preview.gif)
 
 为 [DockCat v0.7](https://github.com/Auwuua/DockCat/tree/v0.7) 和 [DockCatWin v0.4.0](https://github.com/yitian-ma/DockCatWin/tree/v0.4.0) 制作的三套照片资源。三只并排展示供对比，程序一次显示一只。单击换姿势，拖动抱起，右键选择设置和出门。
@@ -14,7 +16,7 @@
 
 - macOS 12+ 支持 Apple Silicon 和 Intel。在 Mac 上解压 macOS 发行包，把 DockCat.app 拖进应用程序并打开。右键进入「设置 → 宠物设置 → 打开资源包位置」，将 Packs 内的三个文件夹放进 CatPacks。选择 ID，点「加载所选」并保存。
 - Windows 10 / 11 x64 将 Windows-x64 发行包全部提取到可写目录，打开 DockCatWin.exe。预选麦芽，提醒默认关闭。右键进入设置，选择资源包，重新加载并保存。
-- 已安装宿主时，只需将本仓库 packs 下的三个文件夹放进 Mac 的 CatPacks 或 Windows 的 UserData/AssetPacks。不要用发行包覆盖已有存档。见 [安装指南](INSTALL.txt)。
+- 已安装宿主时，只需将资源压缩包解压后 Packs 下的三个文件夹放进 Mac 的 CatPacks 或 Windows 的 UserData/AssetPacks。不要用发行包覆盖已有存档。见 [安装指南](INSTALL.txt)。
 
 ## 影像与动作
 
@@ -22,7 +24,7 @@
 
 ## 重新制作
 
-Python 3.11 或更高版本，安装依赖后运行下列命令。已附生成好的 PNG，单纯使用桌宠无需构建。
+Python 3.11 或更高版本，安装依赖后运行下列命令。所有成品 PNG 均在 [Release](https://github.com/zli80738-prog/DockPups/releases/latest) 中，日常使用无需构建。仓库仅保留源图、脚本与预览。运行 render.py 会生成包含署名的 packs 目录。
 
 ```sh
 python -m pip install -r requirements.txt
@@ -39,7 +41,7 @@ python build.py
 python build.py --mac DockCat.zip --win DockCatWin-v0.4.0-win-x64.zip
 ```
 
-检查结果和安装包输出在 dist 目录。构建会核对宿主哈希、压缩包内容、程序架构、PNG 透明度、帧序和脚底高度。发布前请在目标设备上验证启动、拖动、行走、换包和重启。
+检查结果和安装包输出在 dist 目录。构建会核对宿主哈希、压缩包内容、程序架构、PNG 透明度、帧序和脚底高度。当前版本完成了文件与结构校验，尚未在两端实机验证启动和交互。
 
 ## 许可与致谢
 

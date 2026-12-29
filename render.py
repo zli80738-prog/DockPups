@@ -132,6 +132,15 @@ def main():
  for i,id in enumerate(PETS):
   pack=OUT/id
   pack.mkdir(parents=True,exist_ok=True)
+  # Keep the attribution next to each pack, even on a clean checkout.
+  intro,*entries=(ROOT/'PHOTOS.txt').read_text('utf8').split('\n\n')
+  credit=next((e for e in entries if e.strip()==id),None)
+  if credit is None:
+   raise ValueError('No photo credits for '+id)
+  pos=entries.index(credit)
+  stop=next((j for j in range(pos+1,len(entries)) if entries[j].strip() in PETS),len(entries))
+  text='\n\n'.join([intro]+entries[pos:stop]).rstrip('\n')+'\n'
+  (pack/'PHOTOS.txt').write_text(text,'utf8')
   def save(f,im):
    path=pack/(f+'.png');path.parent.mkdir(exist_ok=True,parents=True);im.save(path,compress_level=4)
   for rel,(n,k,r) in cfg[id].items():
