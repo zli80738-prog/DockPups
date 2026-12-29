@@ -1,0 +1,73 @@
+实拍幼犬素材来源与许可 | DockPups 2.0
+照片来自 Wikimedia Commons。多许可作品选用下方列出的单一许可。
+照片各自保留其许可，宿主程序的非商业条款不限制照片的独立使用。
+处理包括抠图、边缘清理、裁剪、调色、缩放，以及部分镜像、四肢与尾巴分层、动画和图标合成。
+署名相同方式共享照片的改编图沿用各自所列的 CC BY-SA 许可。预览中各独立小狗分别适用其图片许可。
+CC0 与公有领域素材的本项目图像改动以 CC0 提供。https://creativecommons.org/publicdomain/zero/1.0/
+转载照片、图标、动画或预览时请带上对应的来源、署名、许可和改动说明。原作者未为本项目背书。
+
+golden-photo
+
+gol073   animations/walk/*.png
+GoldenRetriever Tom.jpg / Jarombouts at the English-language Wikipedia
+https://commons.wikimedia.org/wiki/File:GoldenRetriever_Tom.jpg
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0/
+
+gol052   poses/dialogue/hello.png, app_icons/icon_sleep.png, poses/resting/look.png
+Golden Retriever puppy 2010.jpg / Mtlchung
+https://commons.wikimedia.org/wiki/File:Golden_Retriever_puppy_2010.jpg
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+
+gol037   poses/resting/sit.png, poses/transition/curious.png
+First Day with Her new Family.jpg / SheilaDiana
+https://commons.wikimedia.org/wiki/File:First_Day_with_Her_new_Family.jpg
+CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0
+
+gol014   poses/resting/nap.png
+Adante Power of Gold pup.jpg / Marlies Kloet
+https://commons.wikimedia.org/wiki/File:Adante_Power_of_Gold_pup.jpg
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+
+gol087   poses/held/pickup.png
+Puppy-Golden-Retriever.JPG / Catherin 888
+https://commons.wikimedia.org/wiki/File:Puppy-Golden-Retriever.JPG
+Public domain  
+
+samoyed-photo
+
+sam001   animations/walk/*.png, poses/resting/stand.png, poses/held/pickup.png
+Arild.jpg / Blanka horvath
+https://commons.wikimedia.org/wiki/File:Arild.jpg
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+
+sam007   poses/dialogue/hello.png, app_icons/icon_sleep.png, poses/resting/lie.png
+Щенок самоеда.jpg / ALEEN
+https://commons.wikimedia.org/wiki/File:%D0%A9%D0%B5%D0%BD%D0%BE%D0%BA_%D1%81%D0%B0%D0%BC%D0%BE%D0%B5%D0%B4%D0%B0.jpg
+CC0  https://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+sam005   poses/resting/look.png, poses/transition/curious.png
+Nico8weeks4.jpg / Ixthewiz
+https://commons.wikimedia.org/wiki/File:Nico8weeks4.jpg
+Public domain  
+
+westie-photo
+
+wes008   animations/walk/*.png
+Westie puppy groom.jpg / Lucie Tylová
+https://commons.wikimedia.org/wiki/File:Westie_puppy_groom.jpg
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+
+wes011   poses/dialogue/hello.png, app_icons/icon_sleep.png, poses/resting/look.png
+Westie pups.jpg / Lucie Tylová, Westik.cz
+https://commons.wikimedia.org/wiki/File:Westie_pups.jpg
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0
+
+wes009   poses/resting/lie.png
+Westie puppy.jpg / Sstoy~commonswiki (photograph), CommonGuy (crop and brightness)
+https://commons.wikimedia.org/wiki/File:Westie_puppy.jpg
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0/
+
+wes006   poses/resting/tilt.png, poses/held/pickup.png, poses/transition/curious.png
+WestHighlandWhiteTerrierPuppy5MonthsOld.JPG / Girino Vey!
+https://commons.wikimedia.org/wiki/File:WestHighlandWhiteTerrierPuppy5MonthsOld.JPG
+Public domain  

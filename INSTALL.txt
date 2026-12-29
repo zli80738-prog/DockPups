@@ -1,0 +1,44 @@
+DockPups 2.0  ·  安装与互动指南
+
+金毛叫麦芽，资源包 ID 为 golden-photo。萨摩耶叫雪球，ID 为 samoyed-photo。
+西高地叫米粒，资源包 ID 为 westie-photo。一次显示一只，动图并排展示三种外观。
+照片来自多只真实幼犬，切换姿态时外观会有差异。散步使用分层制作的照片序列。
+
+【Mac 首次安装】macOS 12 或更高版本，支持 Apple 芯片和 Intel
+
+1. 将 DockPups-2.0-macOS.zip 原样传到 Mac。在 Mac 上双击解压，别在 Windows 上先解压 .app。
+2. 把解压出的 DockCat.app 拖进“应用程序”，再从那里打开。第一次看到默认猫咪是正常现象。
+3. 右键点猫咪或 Dock 图标 → 设置 → 宠物设置（Pet）→ 打开资源包位置（Open folder）。
+4. 打开解压文件中的 Packs，把里面的 golden-photo、samoyed-photo、westie-photo 三个文件夹直接复制到刚打开的 CatPacks 中。
+   正确位置是 ~/Library/Application Support/DockCat/CatPacks/golden-photo/manifest.json
+   请勿把外层 Packs 文件夹一起放进去。如果已有同名包，请先备份原来的文件夹。
+5. 回到宠物设置，选择或输入 golden-photo → 加载所选（Load pack）→ 把宠物名字改成麦芽 → 保存。
+   换萨摩耶请选择 samoyed-photo，换西高地请选择 westie-photo。若图标仍显示猫咪，退出 DockCat 再打开。
+6. 如果系统拦截应用，先核对来源与校验值。仍有疑虑就停止运行并查看上游发布说明，不要关闭系统安全保护。
+
+【Windows 首次安装】Windows 10 / 11，x64
+
+1. 在 DockPups-2.0-Windows-x64.zip 上右键，选择“全部提取”，目标选“文档”等可写的新目录。
+2. 打开 DockCatWin-v0.4.0-win-x64 文件夹，双击 DockCatWin.exe。请保留同目录下的 DLL、Resources 和 UserData。
+   便携版无需管理员安装。初始配置预选小金毛麦芽，提醒默认关闭，可在设置中启用。
+3. 右键点狗狗或托盘图标 → 设置 → 资源包 → samoyed-photo 或 westie-photo → 重新加载所选资源包 → 保存。
+   在“小猫名字”一栏可以给狗狗改名。换回小金毛请选择 golden-photo。
+4. 更新或重装时，请先退出程序，备份整个 UserData。不要用新包里的 settings.json 覆盖自己的旧设置。
+
+【已装过 DockCat / DockCatWin】
+可直接使用 DockPups-2.0-Packs.zip。解压后，只复制 Packs 里的 golden-photo、samoyed-photo、westie-photo 三个文件夹。
+Mac 按上面第 3 到 5 步操作。Windows 将三个文件夹放在程序同级的 UserData\AssetPacks\，再进设置加载和保存。
+
+【怎么玩】
+· 单击摸摸它，换个姿势。按住左键拖动可以抱起它，松手后它会在允许的区域落下。
+· 在休息和散步之间它会自动换动作。右键可进入设置、安排出门或退出。
+· 喝水、起身提醒可以在设置里单独调整。昵称与外观是独立设置。
+· 部分原版菜单、对话或收藏品仍会提到猫。Mac 图标可能受系统缓存影响。
+· 看不到狗狗时，检查资源包目录是否多套了一层，确认 manifest.json 在对应文件夹的第一层，再重新加载、保存并重启。
+
+【移除】
+切回 default-lizz 并保存，退出后只移除自己添加的 golden-photo、samoyed-photo 与 westie-photo 文件夹。
+如需卸载程序，退出后移除 DockCat.app 或 Windows 便携文件夹。Windows 用户请先备份 UserData。
+Mac 的原有设置、统计和收藏保存在本机，移除资源包无需清空它们。
+
+宿主程序的非商业许可和改动说明见 NOTICE 与 LICENSE。照片分别按 PHOTOS.txt 中的许可使用。

@@ -1,0 +1,8 @@
+*.zip
+dist/
+__pycache__/
+.venv/
+UserData/
+*.log
+.DS_Store
+Thumbs.db

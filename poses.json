@@ -1,0 +1,98 @@
+{
+  "golden-photo": {
+    "dialogue/hello": [
+      "gol052",
+      0.75,
+      0
+    ],
+    "resting/look": [
+      "gol052",
+      0.75,
+      0
+    ],
+    "resting/sit": [
+      "gol037",
+      0.77,
+      0
+    ],
+    "resting/nap": [
+      "gol014",
+      0.84,
+      0
+    ],
+    "held/pickup": [
+      "gol087",
+      0.71,
+      3
+    ],
+    "transition/curious": [
+      "gol037",
+      0.77,
+      0
+    ]
+  },
+  "samoyed-photo": {
+    "dialogue/hello": [
+      "sam007",
+      0.697,
+      0
+    ],
+    "resting/look": [
+      "sam005",
+      0.75,
+      0
+    ],
+    "resting/lie": [
+      "sam007",
+      0.697,
+      0
+    ],
+    "resting/stand": [
+      "sam001",
+      0.78,
+      0
+    ],
+    "held/pickup": [
+      "sam001",
+      0.74,
+      -7
+    ],
+    "transition/curious": [
+      "sam005",
+      0.75,
+      0
+    ]
+  },
+  "westie-photo": {
+    "dialogue/hello": [
+      "wes011",
+      0.78,
+      0
+    ],
+    "resting/look": [
+      "wes011",
+      0.78,
+      0
+    ],
+    "resting/lie": [
+      "wes009",
+      0.81,
+      0
+    ],
+    "resting/tilt": [
+      "wes006",
+      0.76,
+      0
+    ],
+    "held/pickup": [
+      "wes006",
+      0.71,
+      -6
+    ],
+    "transition/curious": [
+      "wes006",
+      0.76,
+      0
+    ]
+  }
+}

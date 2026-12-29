@@ -1,0 +1,26 @@
+DockPups 2.0 | 实拍幼犬资源包
+
+Mac 宿主 DockCat © 原作者 Auwuua 及项目贡献者
+https://github.com/Auwuua/DockCat
+https://github.com/Auwuua/DockCat/releases/tag/v0.7
+https://github.com/Auwuua/DockCat/releases/download/v0.7/DockCat.zip
+SHA-256 b5f41383f3d0d912ad444b45a3d412f1407f39f6c2a92dbe1edd4e1f434744c4
+
+Windows 宿主 DockCatWin © 移植者 yitian-ma 及项目贡献者
+原始创意、行为设计及默认栗子资源来自 Auwuua/DockCat。
+https://github.com/yitian-ma/DockCatWin
+https://github.com/yitian-ma/DockCatWin/releases/tag/v0.4.0
+https://github.com/yitian-ma/DockCatWin/releases/download/v0.4.0/DockCatWin-v0.4.0-win-x64.zip
+SHA-256 0461d5af28d70641c35b2dae62410433386b85a2a068d316116f67e9af38e050
+
+以上摘要仅对应上游原始压缩包。DockPups 发行包有独立校验值。
+两个宿主依照 PolyForm Noncommercial 1.0.0 分发。原作者保留各自的权利。
+https://polyformproject.org/licenses/noncommercial/1.0.0
+请保留原始许可、版权声明、项目链接和改动说明。未经相关权利人许可，请勿出售、收费分发或捆绑商业产品。
+本项目与上游无隶属关系。打包与动画脚本按同一非商业许可提供。照片及其衍生图像单独授权，详见 PHOTOS.txt。
+
+改动说明
+新增小金毛、萨摩耶和西高地实拍照片的抠图、动画、图标、预览、安装指南和可复现打包工具。
+平台包保留对应上游宿主程序与原有资源。Windows 版新增独立的初始 UserData 配置。
+Mac 版在应用外另附 Packs 目录。没有修改宿主二进制文件、签名、行为或菜单。
+资源包与源码包不含宿主程序。
