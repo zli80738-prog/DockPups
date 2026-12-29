@@ -1,48 +1,36 @@
-# DockPups 2.0 · 实拍幼犬桌宠
+# DockPups · 桌面小狗
 
-**[下载 macOS 版](https://github.com/zli80738-prog/DockPups/releases/download/v2.0.0/DockPups-2.0-macOS.zip)　·　[下载 Windows 版](https://github.com/zli80738-prog/DockPups/releases/download/v2.0.0/DockPups-2.0-Windows-x64.zip)　·　[仅下载狗狗资源](https://github.com/zli80738-prog/DockPups/releases/download/v2.0.0/DockPups-2.0-Packs.zip)**
+![五种外观的任务庆祝效果](celebrate.png)
 
-![麦芽、雪球和米粒的动作对照](preview.gif)
+**[Windows 互动版](https://github.com/zli80738-prog/DockPups/releases/download/v3.0.0-beta.1/DockPups-3.0-Windows-x64.zip) · [Mac 互动版](https://github.com/zli80738-prog/DockPups/releases/download/v3.0.0-beta.1/DockPups-3.0-macOS.zip) · [仅卡通外观](https://github.com/zli80738-prog/DockPups/releases/download/v3.0.0-beta.1/DockPups-Cartoon-Packs.zip) · [仅实拍外观](https://github.com/zli80738-prog/DockPups/releases/download/v2.0.0/DockPups-2.0-Packs.zip)**
 
-为 [DockCat v0.7](https://github.com/Auwuua/DockCat/tree/v0.7) 和 [DockCatWin v0.4.0](https://github.com/yitian-ma/DockCatWin/tree/v0.4.0) 制作的三套照片资源。三只并排展示供对比，程序一次显示一只。单击换姿势，拖动抱起，右键选择设置和出门。
+## 互动预览版 3.0
 
-| 名字 | 品种 | 资源包 ID |
-| --- | --- | --- |
-| 麦芽 | 金毛寻回犬 | `golden-photo` |
-| 雪球 | 萨摩耶 | `samoyed-photo` |
-| 米粒 | 西高地白梗 | `westie-photo` |
+右键小狗，添加待办或选择一项任务专注 25 分钟。完成时点清单里对应的任务，小狗会跳起来撒星星。计时结束只做提醒，任务由你勾选。可以暂停、继续或改用自定义时长。
 
-## 安装
+默认每 30 分钟提示喝水，每 60 分钟提示走动。右键进入「循环提醒」可改间隔、自定义提醒，或输入 0 关闭。任务和偏好保存在本机。单击摸头，双击捡球，按住拖动。右键「换狗狗和互动」可换外观、喂饼干、哄睡或跟随鼠标。
 
-- macOS 12+ 支持 Apple Silicon 和 Intel。在 Mac 上解压 macOS 发行包，把 DockCat.app 拖进应用程序并打开。右键进入「设置 → 宠物设置 → 打开资源包位置」，将 Packs 内的三个文件夹放进 CatPacks。选择 ID，点「加载所选」并保存。
-- Windows 10 / 11 x64 将 Windows-x64 发行包全部提取到可写目录，打开 DockCatWin.exe。预选麦芽，提醒默认关闭。右键进入设置，选择资源包，重新加载并保存。
-- 已安装宿主时，只需将资源压缩包解压后 Packs 下的三个文件夹放进 Mac 的 CatPacks 或 Windows 的 UserData/AssetPacks。不要用发行包覆盖已有存档。见 [安装指南](INSTALL.txt)。
+这是独立应用。Windows 用户请全部提取后打开 DockPups.exe，Mac 用户请在 Mac 上解压并打开 DockPups.app。建议先退出旧桌宠，避免重复提醒。未做发行签名或 Apple 公证。已完成核心逻辑和渲染测试，Windows 已检查进程启动，桌面交互和 Mac 实机运行仍待验证。[完整说明](PLAY.txt) · [预览版发行页](https://github.com/zli80738-prog/DockPups/releases/tag/v3.0.0-beta.1)
 
-## 影像与动作
+## 卡通资源包
 
-选用真实幼犬照片，抠图后清理边缘并调色。一个品种用了不同幼犬的照片，动作之间会有个体差异。每套有 3 张休息图、1 张对话图、1 张抱起图、1 张过渡图、12 帧向右散步序列和 2 张 Mac 图标。部分姿势共用照片。散步按照片分层摆动四肢和尾巴，属于简化动画。菜单与系统行为沿用上游，部分文案仍会提到猫。
+![卡通金毛和萨摩耶](cartoon.gif)
 
-## 重新制作
+已安装 DockCat 或 DockCatWin 的用户可以单独下载卡通资源包。解压后将 Packs 下的 golden、samoyed 目录复制到 Mac 的 CatPacks 或 Windows 的 UserData/AssetPacks，再加载并保存。该包仅包含外观，任务和专注功能请使用上方互动版。
 
-Python 3.11 或更高版本，安装依赖后运行下列命令。所有成品 PNG 均在 [Release](https://github.com/zli80738-prog/DockPups/releases/latest) 中，日常使用无需构建。仓库仅保留源图、脚本与预览。运行 render.py 会生成包含署名的 packs 目录。
+## 构建互动版
 
-```sh
-python -m pip install -r requirements.txt
-python render.py
-python preview.py
-python build.py
-```
+项目根目录运行 `npm install`、`node draw.cjs`、`python render.py`，然后运行 `python assets.py packs packs` 生成 dogs.bin 和图标。需要 Node.js 22+、Python 3.11+、Pillow。Windows 使用 Zig 0.13.0，执行 `zig rc /fo dog.res dog.rc`，再执行 `zig cc -target x86_64-windows-gnu -O2 -s -Wl,--subsystem,windows windows.c dog.res -lgdi32 -luser32 -o DockPups.exe`。Mac 本机可用 `clang -O2 -fno-objc-arc mac.m -framework AppKit -o DockPups` 编译，放入应用包 Contents/MacOS，将 dogs.bin 放入 Contents/Resources。共享逻辑测试使用 `zig cc test.c -o check.exe` 后运行 check.exe。
 
-`layers` 存放处理过的透明照片，`poses.json` 对应各姿态的图像、比例和旋转角度。修改对应图层后可重新生成。更换走路图时需要同步调整 `render.py` 中的关节和轮廓。若更换照片，请更新项目和各包内的 PHOTOS.txt，核实授权。
+## 2.0 实拍资源与原版宿主
 
-构建两端完整发行包时，按 [NOTICE.txt](NOTICE.txt) 所列链接下载上游两个原始 ZIP，在项目根目录运行以下命令。
+[原版 macOS 与 Windows 下载](https://github.com/zli80738-prog/DockPups/releases/tag/v2.0.0) · [原版安装步骤](INSTALL.txt)
 
-```sh
-python build.py --mac DockCat.zip --win DockCatWin-v0.4.0-win-x64.zip
-```
+![实拍三种小狗](preview.gif)
 
-检查结果和安装包输出在 dist 目录。构建会核对宿主哈希、压缩包内容、程序架构、PNG 透明度、帧序和脚底高度。当前版本完成了文件与结构校验，尚未在两端实机验证启动和交互。
+支持金毛麦芽、萨摩耶雪球和西高地米粒。实拍图来自多只真实幼犬。修改 layers 中的素材后运行 python render.py 和 python preview.py 生成图片。python build.py 用于 2.0 的实拍资源包，详情见 [原版构建说明](https://github.com/zli80738-prog/DockPups/blob/v2.0.0/README.md)。
 
-## 许可与致谢
+## 来源和许可
 
-本项目为非官方资源包。宿主与脚本适用 [PolyForm Noncommercial 1.0.0](LICENSE.txt)。照片及其改编图依 [PHOTOS.txt](PHOTOS.txt) 所列许可独立使用。请保留作者、来源、许可链接和改动记录。感谢 Wikimedia Commons 的摄影者，以及 Auwuua、yitian-ma 和上游贡献者。
+程序、脚本、卡通素材按 [PolyForm Noncommercial 1.0.0](LICENSE.txt) 提供。实拍照片及改编图按 [PHOTOS.txt](PHOTOS.txt) 中各自的许可使用。感谢 [DockCat](https://github.com/Auwuua/DockCat)、[DockCatWin](https://github.com/yitian-ma/DockCatWin) 和 Wikimedia Commons 摄影者。[2.0 上游版本及改动记录](NOTICE.txt)
+
